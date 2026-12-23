@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "I still smell like beach towels and one airport pretzel."
+ENTRY = "Next trip, pack less: I carried your souvenirs and your secrets."
 
 def main():
     out = Path("output")
